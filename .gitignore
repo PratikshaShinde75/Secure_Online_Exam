@@ -1,0 +1,16 @@
+
+node_modules/
+dist/
+*.local
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# HTTPS certificates
+certs/
+
+# SQLite database folder
+server/data/
+
